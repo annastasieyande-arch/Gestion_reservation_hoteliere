@@ -46,7 +46,7 @@ public final class ReservationService {
         return false;
     }
 
-    // RG1 : ne retourne que les reservations dont le statut est VALIDEE
+    
     public static List<Reservation> getReservationsActives() {
         List<Reservation> actives = new ArrayList<Reservation>();
         for (Reservation reservation : collection) {
